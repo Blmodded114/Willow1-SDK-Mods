@@ -1,0 +1,10 @@
+[project]
+name = "autopickup"
+version = "1.0"
+authors = [{ name = "BlModded114" }]
+description = "Money and ammo picks up when you walk on them."
+
+[tool.sdkmod]
+name = "Auto Pickup"
+supported_games = ["BL1"]
+download = "https://github.com/Blmodded114/Willow1-SDK-Mods/raw/refs/heads/main/autopickup/autopickup.sdkmod"
