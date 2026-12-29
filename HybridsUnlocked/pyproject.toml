@@ -1,0 +1,10 @@
+[project]
+name = "HybridsUnlocked"
+version = "1.0"
+authors = [{ name = "BlModded114" }]
+description = "Allows basically every unique gun to be able to spawn as a hybrid, including with knoxx dlc parts."
+
+[tool.sdkmod]
+name = "Hybrids Unlocked"
+mod_type = "Standard"
+supported_games = ["BL1"]
