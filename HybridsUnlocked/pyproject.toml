@@ -8,3 +8,4 @@ description = "Allows basically every unique gun to be able to spawn as a hybrid
 name = "Hybrids Unlocked"
 mod_type = "Standard"
 supported_games = ["BL1"]
+download = "https://github.com/Blmodded114/Willow1-SDK-Mods/raw/refs/heads/main/HybridsUnlocked/HybridsUnlocked.sdkmod"
