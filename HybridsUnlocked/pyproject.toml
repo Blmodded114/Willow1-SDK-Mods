@@ -1,8 +1,13 @@
 [project]
 name = "HybridsUnlocked"
-version = "1.1"
+version = "1.2"
 authors = [{ name = "BlModded114" }]
 description = "Allows basically every unique gun to be able to spawn as a hybrid, including with knoxx dlc parts."
+
+[project.urls]
+Homepage = "https://github.com/Blmodded114/Willow1-SDK-Mods"
+Repository = "https://github.com/Blmodded114/Willow1-SDK-Mods.git"
+"Bug Tracker" = "https://github.com/Blmodded114/Willow1-SDK-Mods/issues"
 
 [tool.sdkmod]
 name = "Hybrids Unlocked"
